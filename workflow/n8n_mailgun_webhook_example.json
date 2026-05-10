@@ -1,0 +1,41 @@
+{
+  "name": "Mailgun to Contract Intake Agent",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "mailgun-contract-intake",
+        "responseMode": "responseNode"
+      },
+      "name": "Mailgun Webhook",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [260, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "http://contract-intake-agent:8000/webhooks/email",
+        "sendBody": true,
+        "contentType": "multipart-form-data"
+      },
+      "name": "Forward to Agent",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [520, 300]
+    }
+  ],
+  "connections": {
+    "Mailgun Webhook": {
+      "main": [
+        [
+          {
+            "node": "Forward to Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  }
+}

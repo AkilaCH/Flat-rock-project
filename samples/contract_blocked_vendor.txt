@@ -1,0 +1,14 @@
+Master Data Processing Agreement
+
+Service Provider: RedPeak Data Brokers Inc
+Counterparty: Pears Scandinavia AB
+Effective Date: 2026-07-01
+Contract Value: USD 12,000
+Payment Terms: 30 days
+Governing Law: Delaware, United States
+Renewal Notice: 45 days
+Liability Cap: USD 12,000
+Confidentiality clause included.
+Personal Data: Supplier will process customer PII and behavioral profiles.
+Data Residency: US-only storage with offshore sub-processors allowed.
+DPA Required: No separate DPA is required according to supplier template.
